@@ -1,0 +1,1 @@
+print("Welcome to the Adventure Time game!")
